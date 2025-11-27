@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九佰街社区团购加盟官网 - 社区创业新风口，0费加盟稳盈利</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", sans-serif; }
+        :root {
+            --primary-red: #D82128; /* 主红 */
+            --light-red: #FDE8EA;   /* 浅红 */
+            --dark-red: #B71C21;    /* 深红 */
+            --text-dark: #212121;   /* 深色文字 */
+            --text-gray: #666666;   /* 灰色文字 */
+            --text-light: #999999;  /* 浅灰文字 */
+            --white: #FFFFFF;       /* 白色 */
+            --shadow: 0 2px 15px rgba(0,0,0,0.1); /* 阴影 */
+            --radius: 12px;         /* 圆角 */
+            --blue: #0066CC;        /* 辅助蓝 */
+            --transition: all 0.3s ease; /* 过渡动画 */
+        }
+        body { 
+            background-color: #FAFAFA; 
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        .container { 
+            width: 1200px; 
+            margin: 0 auto; 
+            padding: 0 20px; 
+        }
+        
+        /* 导航栏 */
+        .nav { 
+            background: var(--white); 
+            box-shadow: var(--shadow); 
+            position: sticky; 
+            top: 0; 
+            z-index: 999; 
+            padding: 15px 0;
+        }
+        .nav-content { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+        .logo { 
+            font-size: 28px; 
+            font-weight: 700; 
+            color: var(--primary-red); 
+            letter-spacing: 1px;
+        }
+        .nav-menu { 
+            display: flex; 
+            gap: 30px; 
+        }
+        .nav-menu a { 
+            text-decoration: none; 
+            color: var(--text-dark); 
+            font-size: 16px; 
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-red);
+            transition: var(--transition);
+        }
+        .nav-menu a:hover { 
+            color: var(--primary-red); 
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        .join-btn { 
+            background: var(--primary-red);
+            color: var(--white) !important; 
+            padding: 10px 25px; 
+            border-radius: 25px;
+            box-shadow: 0 4px 12px rgba(216, 33, 40, 0.2);
+        }
+        .join-btn:hover { 
+            background: var(--dark-red); 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(216, 33, 40, 0.3);
+        }
+
+        /* Banner区 */
+        .banner { 
+            background: linear-gradient(135deg, var(--light-red) 0%, #FFF5F6 100%); 
+            padding: 80px 0; 
+            margin-bottom: 70px;
+            position: relative;
+            overflow: hidden;
+        }
+        .banner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: url('https://picsum.photos/id/1060/1200/800') no-repeat center/cover;
+            opacity: 0.05;
+            z-index: 0;
+        }
+        .banner-content { 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between;
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        .banner-text { 
+            width: 55%; 
+        }
+        .banner-text h1 { 
+            font-size: 42px; 
+            color: var(--text-dark); 
+            line-height: 1.3; 
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        .banner-text h1 span { 
+            color: var(--primary-red); 
+        }
+        .banner-tag { 
+            display: flex; 
+            gap: 15px; 
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+        .banner-tag div { 
+            background: var(--white); 
+            padding: 10px 20px; 
+            border-radius: 20px; 
+            font-size: 14px; 
+            color: var(--text-gray);
+            box-shadow: var(--shadow);
+        }
+        .banner-desc { 
+            font-size: 16px; 
+            color: var(--text-gray); 
+            line-height: 1.8; 
+            margin-bottom: 35px;
+        }
+        .banner-btn { 
+            display: flex; 
+            gap: 20px; 
+        }
+        .primary-btn { 
+            background: var(--primary-red);
+            color: var(--white); 
+            border: none; 
+            padding: 14px 30px; 
+            border-radius: 25px; 
+            font-size: 16px; 
+            font-weight: 600; 
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(216, 33, 40, 0.2);
+        }
+        .primary-btn:hover { 
+            background: var(--dark-red); 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(216, 33, 40, 0.3);
+        }
+        .secondary-btn { 
+            background: var(--white); 
+            color: var(--primary-red); 
+            border: 1px solid var(--primary-red); 
+            padding: 14px 30px; 
+            border-radius: 25px; 
+            font-size: 16px; 
+            font-weight: 600; 
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .secondary-btn:hover {
+            background: var(--light-red);
+            transform: translateY(-2px);
+        }
+        .banner-img { 
+            width: 42%; 
+        }
+        .banner-img img { 
+            width: 100%; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        .banner-img img:hover {
+            transform: scale(1.02);
+        }
+
+        /* 通用标题 */
+        .section-title { 
+            text-align: center; 
+            margin-bottom: 50px; 
+        }
+        .section-title h2 { 
+            font-size: 32px; 
+            color: var(--text-dark); 
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+            font-weight: 700;
+        }
+        .section-title h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0; 
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px; 
+            height: 4px;
+            background: var(--primary-red);
+            border-radius: 2px;
+        }
+        .section-title p { 
+            font-size: 16px; 
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* 关于企业模块 */
+        .about-company {
+            background: var(--white);
+            padding: 80px 0;
+            margin-bottom: 70px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        .about-company::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-red), #E84A50);
+        }
+        .about-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-text {
+            flex: 2;
+        }
+        .about-text h3 {
+            font-size: 24px;
+            color: var(--primary-red);
+            margin-bottom: 25px;
+            border-left: 5px solid var(--primary-red);
+            padding-left: 15px;
+            font-weight: 600;
+        }
+        .about-text p {
+            font-size: 16px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .about-text p strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+        .about-stats {
+            flex: 1;
+            background: var(--light-red);
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: inset 0 0 10px rgba(216, 33, 40, 0.05);
+        }
+        .about-stat-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(216, 33, 40, 0.1);
+        }
+        .about-stat-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .stat-number {
+            font-size: 32px;
+            color: var(--primary-red);
+            font-weight: bold;
+            min-width: 90px;
+        }
+        .stat-desc {
+            font-size: 15px;
+            color: var(--text-gray);
+            line-height: 1.4;
+        }
+
+        /* 核心政策区 */
+        .policy { 
+            margin-bottom: 80px; 
+        }
+        .policy-cards { 
+            display: grid; 
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 25px;
+        }
+        .policy-card { 
+            background: var(--white); 
+            padding: 30px 20px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow); 
+            text-align: center;
+            border-top: 4px solid var(--primary-red);
+            transition: var(--transition);
+        }
+        .policy-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+        }
+        .policy-icon { 
+            font-size: 40px; 
+            color: var(--primary-red); 
+            margin-bottom: 20px;
+        }
+        .policy-card h3 { 
+            font-size: 19px; 
+            color: var(--text-dark); 
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .policy-card p { 
+            font-size: 15px; 
+            color: var(--text-light); 
+            line-height: 1.6;
+        }
+
+        /* 扶持政策区 */
+        .support { 
+            background: var(--light-red); 
+            padding: 80px 0; 
+            margin-bottom: 70px;
+            position: relative;
+        }
+        .support::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(to top, #FAFAFA, transparent);
+            z-index: 1;
+        }
+        .support-tabs { 
+            display: flex; 
+            justify-content: center; 
+            gap: 25px; 
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        .support-tab { 
+            padding: 10px 25px; 
+            background: var(--white); 
+            border: none; 
+            border-radius: 20px; 
+            font-size: 16px; 
+            font-weight: 600; 
+            color: var(--text-gray); 
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+        .support-tab.active { 
+            background: var(--primary-red); 
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(216, 33, 40, 0.2);
+        }
+        .support-content { 
+            background: var(--white); 
+            padding: 40px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow);
+            position: relative;
+            z-index: 2;
+        }
+        .support-list { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 25px;
+        }
+        .support-item { 
+            display: flex; 
+            align-items: flex-start; 
+            gap: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        .support-item:hover {
+            background: var(--light-red);
+        }
+        .support-item-icon { 
+            background: var(--primary-red); 
+            color: var(--white); 
+            width: 45px; 
+            height: 45px; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-weight: bold; 
+            flex-shrink: 0;
+            font-size: 18px;
+            box-shadow: 0 3px 10px rgba(216, 33, 40, 0.2);
+        }
+        .support-item-text h4 { 
+            font-size: 17px; 
+            color: var(--text-dark); 
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .support-item-text p { 
+            font-size: 15px; 
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* 门店开业模块（优化后） */
+        .store-opening {
+            margin-bottom: 80px;
+        }
+        .store-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+            max-width: 1000px; /* 加宽容器 */
+            margin: 0 auto;
+        }
+        .store-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .store-card .img-container {
+            width: 100%;
+            overflow: hidden;
+            border-radius: var(--radius) var(--radius) 0 0;
+        }
+        .store-card img {
+            width: 100%;
+            height: 500px; /* 大幅增加高度，适配大图 */
+            object-fit: cover; /* 保持图片比例，避免拉伸 */
+            transition: var(--transition);
+            object-position: center; /* 居中显示核心内容 */
+        }
+        .store-card:hover img {
+            transform: scale(1.03);
+        }
+        .store-card-text {
+            padding: 35px; /* 增加内边距，平衡图文比例 */
+            text-align: center;
+        }
+        .store-card-text h3 {
+            font-size: 24px;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        .store-card-text p {
+            font-size: 16px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .store-card-text p span {
+            color: var(--primary-red);
+            font-weight: 700;
+        }
+        .store-card-text .highlight {
+            color: var(--primary-red);
+            font-size: 17px;
+            font-weight: 600;
+            display: block;
+        }
+
+        /* 成本收益区 */
+        .cost-profit { 
+            margin-bottom: 80px; 
+        }
+        .cost-profit-content { 
+            display: flex; 
+            gap: 35px;
+        }
+        .cost-table, .profit-table { 
+            flex: 1; 
+            background: var(--white); 
+            padding: 30px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        .cost-table:hover, .profit-table:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .table-title { 
+            font-size: 20px; 
+            color: var(--text-dark); 
+            margin-bottom: 20px; 
+            text-align: center;
+            font-weight: 600;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light-red);
+        }
+        .cost-table table, .profit-table table { 
+            width: 100%; 
+            border-collapse: collapse; 
+        }
+        .cost-table td, .profit-table td { 
+            padding: 12px 20px; 
+            border-bottom: 1px solid #F0F0F0;
+            font-size: 15px;
+        }
+        .cost-table td:first-child, .profit-table td:first-child { 
+            color: var(--text-gray);
+            font-weight: 500;
+        }
+        .cost-table td:last-child, .profit-table td:last-child { 
+            color: var(--text-dark); 
+            text-align: right;
+            font-weight: 500;
+        }
+        .total-row td { 
+            font-weight: bold; 
+            font-size: 17px;
+            border-bottom: none;
+            color: var(--primary-red) !important;
+            padding-top: 15px;
+        }
+
+        /* 加盟要求&区域 */
+        .require-area { 
+            display: flex; 
+            gap: 35px; 
+            margin-bottom: 80px;
+        }
+        .require, .area { 
+            flex: 1; 
+            background: var(--white); 
+            padding: 30px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        .require:hover, .area:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .require h3, .area h3 { 
+            font-size: 20px; 
+            color: var(--text-dark); 
+            margin-bottom: 20px; 
+            text-align: center;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light-red);
+            font-weight: 600;
+        }
+        .require-list { 
+            list-style: none; 
+        }
+        .require-list li { 
+            padding: 10px 0; 
+            color: var(--text-gray); 
+            display: flex; 
+            align-items: center; 
+            gap: 15px;
+            font-size: 15px;
+            border-bottom: 1px solid #F8F8F8;
+        }
+        .require-list li:last-child {
+            border-bottom: none;
+        }
+        .require-list li::before { 
+            content: "✓"; 
+            color: var(--primary-red); 
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .area-list { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 15px;
+        }
+        .area-item { 
+            background: var(--light-red); 
+            padding: 12px; 
+            border-radius: 8px; 
+            color: var(--text-gray); 
+            text-align: center;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .area-item:hover {
+            background: var(--primary-red);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* 加盟流程区 */
+        .process { 
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            padding: 80px 0; 
+            margin-bottom: 80px;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        .process::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://picsum.photos/id/1048/1920/1080') no-repeat center/cover;
+            opacity: 0.08;
+            z-index: 1;
+        }
+        .process .section-title h2 { 
+            color: var(--white); 
+        }
+        .process .section-title h2::after { 
+            background: var(--white); 
+        }
+        .process .section-title p { 
+            color: #F8DADA;
+            font-size: 16px;
+        }
+        .process-steps { 
+            display: flex; 
+            justify-content: space-between; 
+            position: relative;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+        .process-steps::before { 
+            content: ""; 
+            position: absolute; 
+            top: 35px; 
+            left: 80px; 
+            right: 80px; 
+            height: 3px; 
+            background: rgba(255,255,255,0.3); 
+            z-index: 1;
+        }
+        .process-step { 
+            width: 16%; 
+            text-align: center; 
+            position: relative; 
+            z-index: 2;
+        }
+        .step-number { 
+            width: 70px; 
+            height: 70px; 
+            background: var(--white); 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: 24px; 
+            font-weight: bold; 
+            color: var(--primary-red); 
+            margin: 0 auto 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: var(--transition);
+        }
+        .process-step:hover .step-number {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        .process-step h4 { 
+            font-size: 17px; 
+            color: var(--white); 
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .process-step p { 
+            font-size: 14px; 
+            color: #F8DADA;
+            line-height: 1.5;
+        }
+
+        /* 报名咨询区 */
+        .consult { 
+            margin-bottom: 80px; 
+        }
+        .consult-content { 
+            background: var(--white); 
+            padding: 40px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow); 
+            display: flex; 
+            align-items: center; 
+            gap: 40px;
+            transition: var(--transition);
+        }
+        .consult-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .consult-form { 
+            flex: 1; 
+        }
+        .form-title { 
+            font-size: 22px; 
+            color: var(--text-dark); 
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        .form-group { 
+            margin-bottom: 20px; 
+        }
+        .form-group label { 
+            display: block; 
+            margin-bottom: 8px; 
+            color: var(--text-gray); 
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .form-group input { 
+            width: 100%; 
+            padding: 12px 20px; 
+            border: 1px solid #E0E0E0; 
+            border-radius: 8px; 
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            box-shadow: 0 0 0 3px rgba(216, 33, 40, 0.1);
+        }
+        .form-btn { 
+            width: 100%; 
+            background: var(--primary-red);
+            color: var(--white); 
+            border: none; 
+            padding: 14px; 
+            border-radius: 8px; 
+            font-size: 17px; 
+            font-weight: 600; 
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 10px;
+            box-shadow: 0 4px 12px rgba(216, 33, 40, 0.2);
+        }
+        .form-btn:hover { 
+            background: var(--dark-red); 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(216, 33, 40, 0.3);
+        }
+        .consult-contact { 
+            flex: 1; 
+            text-align: center; 
+            padding: 30px;
+            background: var(--light-red);
+            border-radius: var(--radius);
+            box-shadow: inset 0 0 10px rgba(216, 33, 40, 0.05);
+        }
+        .contact-title { 
+            font-size: 20px; 
+            color: var(--text-dark); 
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .contact-phone { 
+            font-size: 36px; 
+            color: var(--primary-red); 
+            font-weight: bold; 
+            margin-bottom: 20px;
+        }
+        .contact-desc { 
+            color: var(--text-gray); 
+            margin-bottom: 12px; 
+            font-size: 15px; 
+            line-height: 1.6;
+        }
+        .contact-highlight { 
+            color: var(--primary-red); 
+            font-weight: 600; 
+            font-size: 17px; 
+            margin: 15px 0; 
+            display: block;
+        }
+
+        /* 品牌实力区 */
+        .brand { 
+            margin-bottom: 80px; 
+        }
+        .brand-cards { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 25px;
+        }
+        .brand-card { 
+            background: var(--white); 
+            padding: 35px 25px; 
+            border-radius: var(--radius); 
+            box-shadow: var(--shadow); 
+            text-align: center;
+            transition: var(--transition);
+        }
+        .brand-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        }
+        .brand-icon { 
+            font-size: 45px; 
+            color: var(--primary-red); 
+            margin-bottom: 25px;
+        }
+        .brand-card h3 { 
+            font-size: 20px; 
+            color: var(--text-dark); 
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .brand-card p { 
+            font-size: 15px; 
+            color: var(--text-light); 
+            line-height: 1.7;
+        }
+
+        /* 页脚 */
+        .footer { 
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: var(--white); 
+            padding: 70px 0 30px;
+        }
+        .footer-content { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 40px;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .footer-logo { 
+            font-size: 24px; 
+            font-weight: bold; 
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .footer-desc { 
+            color: #F8DADA; 
+            font-size: 15px; 
+            line-height: 1.7;
+            max-width: 300px;
+        }
+        .footer-contact h4, .footer-links h4 { 
+            font-size: 18px; 
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+        }
+        .footer-contact p { 
+            color: #F8DADA; 
+            font-size: 15px; 
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .footer-links ul { 
+            list-style: none; 
+        }
+        .footer-links li { 
+            margin-bottom: 10px; 
+        }
+        .footer-links a { 
+            color: #F8DADA; 
+            text-decoration: none; 
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .footer-links a:hover { 
+            color: var(--white); 
+            padding-left: 5px;
+        }
+        .copyright { 
+            text-align: center; 
+            color: #F0B0B3; 
+            font-size: 14px; 
+            padding-top: 30px; 
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* 响应式适配（优化门店图片显示） */
+        @media (max-width: 992px) {
+            .policy-cards { grid-template-columns: repeat(2, 1fr); }
+            .brand-cards { grid-template-columns: repeat(2, 1fr); }
+            .cost-profit-content { flex-direction: column; }
+            .require-area { flex-direction: column; }
+            .consult-content { flex-direction: column; }
+            .about-content { flex-direction: column; }
+            .process-steps { flex-wrap: wrap; justify-content: center; }
+            .process-step { width: 45%; margin-bottom: 30px; }
+            .store-card img { height: 400px; } /* 平板端适当降低高度 */
+        }
+        @media (max-width: 768px) {
+            .banner-content { flex-direction: column; }
+            .banner-text { width: 100%; }
+            .banner-img { width: 100%; }
+            .banner-text h1 { font-size: 32px; }
+            .support-list { grid-template-columns: 1fr; }
+            .policy-cards { grid-template-columns: 1fr; }
+            .brand-cards { grid-template-columns: 1fr; }
+            .process-step { width: 100%; margin-bottom: 30px; }
+            .store-card img { height: 300px; } /* 手机横屏降低高度 */
+            .about-stats { margin-top: 20px; }
+            .footer-content { flex-direction: column; }
+        }
+        @media (max-width: 576px) {
+            .container { width: 100%; padding: 0 15px; }
+            .banner { padding: 50px 0; }
+            .banner-btn { flex-direction: column; }
+            .section-title h2 { font-size: 26px; }
+            .support-content { padding: 20px; }
+            .consult-content { padding: 20px; }
+            .store-card-text h3 { font-size: 20px; }
+            .store-card img { height: 220px; } /* 手机竖屏进一步适配 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="nav">
+        <div class="container nav-content">
+            <div class="logo">九佰街社区团购</div>
+            <div class="nav-menu">
+                <a href="#about-company">关于我们</a>
+                <a href="#policy">加盟政策</a>
+                <a href="#support">总部扶持</a>
+                <a href="#store-opening">门店开业</a>
+                <a href="#cost-profit">成本收益</a>
+                <a href="#process">加盟流程</a>
+                <a href="#consult" class="join-btn">立即加盟</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner区 -->
+    <div class="banner">
+        <div class="container banner-content">
+            <div class="banner-text">
+                <h1>0费加盟·5万启动<br>社区团购<span>创业新机遇</span></h1>
+                <div class="banner-tag">
+                    <div>万亿级社区消费市场</div>
+                    <div>超99%加盟店盈利</div>
+                    <div>4-5个月快速回本</div>
+                </div>
+                <p class="banner-desc">0加盟费、0保证金、0押金，无任何隐性收费！总部全流程扶持，从选址到运营一站式代办，5万元轻松开店，稳定年赚15-20万！</p>
+                <div class="banner-btn">
+                    <button class="primary-btn">立即咨询加盟</button>
+                    <button class="secondary-btn">获取详细资料</button>
+                </div>
+            </div>
+            <div class="banner-img">
+                <img src="8d122fb4994695a346bad25379f78dd4.jpg" alt="九佰街社区团购门店实拍">
+            </div>
+        </div>
+    </div>
+
+    <!-- 关于企业模块 -->
+    <div class="about-company" id="about-company">
+        <div class="container">
+            <div class="section-title">
+                <h2>关于九佰街 · 深耕东北的社区团购领军品牌</h2>
+                <p>六年沉淀，以实力打造区域民生保障平台</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>企业介绍</h3>
+                    <p>九佰街（大庆）电子商务有限公司创立于2018年，旗下运营"九佰街"社区团购品牌，自2019年6月以"路边摊儿"的创新模式进军社区电商领域以来，已发展成为东北地区规模领先的社区团购平台。公司以"<strong>为老百姓省钱</strong>"为核心理念，通过产地直采、工厂直发的高效供应链，累计服务超100万家庭用户，2024年实现销售额4.1亿元，持续领跑区域市场。</p>
+                    <p>经过六年深耕，企业构建起覆盖多级市场的立体化运营网络。目前拥有985名社区团长和56台专业配送车辆，依托40条智能规划线路，形成"社区提货点+直营门店"双轮驱动模式。2024年在哈尔滨及县域开设35家加盟店，将服务半径延伸至大庆五区四县、哈尔滨江北、齐齐哈尔市区及绥化安达、肇东等核心区域，日均触达超300万消费人群。</p>
+                    <p>公司投资建设的10000多平方米现代化分拣中心，集成常温仓储、保鲜库、冷冻库三大功能区，配备智能分拣系统和冷链物流体系，可实现日处理订单超10万件。通过"线上预售+次日达"的运营机制，将农产品流通环节压缩30%以上，确保消费者能以市场价7折获得新鲜果蔬、日用品等优质商品。</p>
+                    <p>作为黑龙江省重点扶持的电商企业，九佰街获得农业农村局等部门的政策支持，通过"基地直连社区"模式，年助销本地农产品超2.3万吨。企业创新打造的"团长创业计划"带动900余人实现家门口就业，形成"企业-团长-农户"多方共赢的产业生态。</p>
+                    <p>面向未来，九佰街将持续深化数字化供应链建设，计划三年内建成覆盖东北三省的社区服务网络，通过智能仓储升级和冷链技术迭代，将配送时效提升至"半日达"，致力于成为区域性民生保障体系的重要支撑平台，让更多家庭享受"好货不贵"的美好生活。</p>
+                </div>
+                <div class="about-stats">
+                    <div class="about-stat-item">
+                        <div class="stat-number">4.1亿</div>
+                        <div class="stat-desc">2024年销售额</div>
+                    </div>
+                    <div class="about-stat-item">
+                        <div class="stat-number">10万㎡</div>
+                        <div class="stat-desc">现代化分拣中心</div>
+                    </div>
+                    <div class="about-stat-item">
+                        <div class="stat-number">100万+</div>
+                        <div class="stat-desc">累计服务家庭用户</div>
+                    </div>
+                    <div class="about-stat-item">
+                        <div class="stat-number">2.3万吨</div>
+                        <div class="stat-desc">年助销本地农产品</div>
+                    </div>
+                    <div class="about-stat-item">
+                        <div class="stat-number">985人</div>
+                        <div class="stat-desc">社区团长规模</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 核心政策区 -->
+    <div class="policy" id="policy">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心加盟政策 · 低门槛高保障</h2>
+                <p>打破传统创业壁垒，让普通人轻松实现创业梦想</p>
+            </div>
+            <div class="policy-cards">
+                <div class="policy-card">
+                    <div class="policy-icon">✦</div>
+                    <h3>零费用加盟</h3>
+                    <p>0加盟费、0保证金、0押金，无任何隐性收费，创业无压力</p>
+                </div>
+                <div class="policy-card">
+                    <div class="policy-icon">✦</div>
+                    <h3>轻投入启动</h3>
+                    <p>综合成本仅5万元，涵盖房租、设备、货款、拉新，资金压力小</p>
+                </div>
+                <div class="policy-card">
+                    <div class="policy-icon">✦</div>
+                    <h3>短周期回本</h3>
+                    <p>总部数据支撑，4-5个月即可回本，后续持续稳定盈利</p>
+                </div>
+                <div class="policy-card">
+                    <div class="policy-icon">✦</div>
+                    <h3>区域保护</h3>
+                    <p>专属经营区域，避免同城恶意竞争，保障单店收益空间</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 扶持政策区 -->
+    <div class="support" id="support">
+        <div class="container">
+            <div class="section-title">
+                <h2>总部七大扶持 · 全程保驾护航</h2>
+                <p>从0到1全流程赋能，小白也能轻松当老板</p>
+            </div>
+            <div class="support-tabs">
+                <button class="support-tab active">一站式开店</button>
+                <button class="support-tab">全周期运营</button>
+            </div>
+            <div class="support-content">
+                <div class="support-list">
+                    <div class="support-item">
+                        <div class="support-item-icon">1</div>
+                        <div class="support-item-text">
+                            <h4>选址评估</h4>
+                            <p>专业团队实地考察，结合社区流量、消费能力锁定高潜力点位</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">2</div>
+                        <div class="support-item-text">
+                            <h4>执照办理</h4>
+                            <p>全程协助代办营业执照，指导材料准备+流程跟进，节省时间精力</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">3</div>
+                        <div class="support-item-text">
+                            <h4>设备配送</h4>
+                            <p>统一配备收银机、货架等基础设备，省心省力省成本</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">4</div>
+                        <div class="support-item-text">
+                            <h4>货品陈列</h4>
+                            <p>标准化陈列方案，优化顾客购物体验，提升转化率</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">5</div>
+                        <div class="support-item-text">
+                            <h4>营销支持</h4>
+                            <p>开业拉新+节日促销+店庆活动持续输出，快速积累客源</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">6</div>
+                        <div class="support-item-text">
+                            <h4>供应链保障</h4>
+                            <p>成熟货盘结构，货源稳定品类丰富，供货价低于市场价20%-30%</p>
+                        </div>
+                    </div>
+                    <div class="support-item">
+                        <div class="support-item-icon">7</div>
+                        <div class="support-item-text">
+                            <h4>售后响应</h4>
+                            <p>专属运营顾问一对一对接，经营问题快速响应解决，保障店面正常运营</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 门店开业模块（优化后） -->
+    <div class="store-opening" id="store-opening">
+        <div class="container">
+            <div class="section-title">
+                <h2>门店开业 · 暴力拉新引爆客流</h2>
+                <p>标准化拉新方案，每家加盟店开业即爆满，快速回笼资金</p>
+            </div>
+            <div class="store-card">
+                <div class="img-container">
+                    <!-- 此处替换为你的图片链接 -->
+                    <img src="https://p3-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/5f1fdb2624044651ad284f0ccb58b201.jpg~tplv-a9rns2rl98-24:720:720.image?rcl=20251127135519ACD20A326260C927F1F8&rk3s=8e244e95&rrcfp=8a172a1a&x-expires=1764827720&x-signature=shGkBu%2Bt%2FyVk8kgmPE7chTGUX7o%3D" 
+                         alt="九佰街各加盟店开业暴力拉新现场">
+                </div>
+                <div class="store-card-text">
+                    <h3>各加盟店开业暴力拉新画面</h3>
+                    <p>九佰街<span>35家加盟店</span>开业均实现「暴力拉新」效果！依托总部定制化的开业营销方案，结合爆款商品秒杀、社群裂变、到店有礼等多重策略，单店开业首日客流量普遍突破<span>1000+</span>人，单日营业额最高达<span>6万</span>元！</p>
+                    <p class="highlight">江北、群力、拜泉等核心区域加盟店开业7天内最高拉新3000人，次月即可实现稳定盈利，拉新转化效果远超行业平均水平3倍以上！</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 成本收益区 -->
+    <div class="cost-profit" id="cost-profit">
+        <div class="container">
+            <div class="section-title">
+                <h2>成本收益 · 透明化呈现</h2>
+                <p>投资有保障，收益看得见，让创业更安心</p>
+            </div>
+            <div class="cost-profit-content">
+                <div class="cost-table">
+                    <h3 class="table-title">投资预算明细（单位：元）</h3>
+                    <table>
+                        <tr>
+                            <td>门店房租</td>
+                            <td>30000</td>
+                        </tr>
+                        <tr>
+                            <td>设备采购</td>
+                            <td>5000</td>
+                        </tr>
+                        <tr>
+                            <td>标品货款</td>
+                            <td>10000</td>
+                        </tr>
+                        <tr>
+                            <td>开业拉新</td>
+                            <td>5000</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td>综合启动成本</td>
+                            <td>50000</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="profit-table">
+                    <h3 class="table-title">收益预测</h3>
+                    <table>
+                        <tr>
+                            <td>日均客流</td>
+                            <td>80-120人</td>
+                        </tr>
+                        <tr>
+                            <td>月均净利润</td>
+                            <td>1.2-1.5万元</td>
+                        </tr>
+                        <tr>
+                            <td>回本周期</td>
+                            <td>4-5个月</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td>年净利润（稳定运营后）</td>
+                            <td>15-20万元</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 加盟要求&区域 -->
+    <div class="require-area">
+        <div class="container">
+            <div class="require">
+                <h3>加盟要求 · 简单易达</h3>
+                <ul class="require-list">
+                    <li>认可九佰街经营模式，专注社区团购业务（可办烟证增加盈利点）</li>
+                    <li>严格使用总部指定银豹收银系统，统一运营标准</li>
+                    <li>具备5万元启动资金，有创业决心和执行力</li>
+                    <li>服从总部区域规划，不跨区经营，遵守品牌管理规范</li>
+                </ul>
+            </div>
+            <div class="area">
+                <h3>可加盟区域 · 名额有限</h3>
+                <div class="area-list">
+                    <div class="area-item">哈尔滨市·江北区</div>
+                    <div class="area-item">哈尔滨市·群力区</div>
+                    <div class="area-item">齐齐哈尔·拜泉县</div>
+                    <div class="area-item">齐齐哈尔·克东县</div>
+                    <div class="area-item">绥化市·明水县</div>
+                    <div class="area-item">绥化市·兰西县</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 加盟流程区 -->
+    <div class="process" id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>6步轻松开店 · 创业无忧</h2>
+                <p>标准化流程，清晰高效，让开店更简单</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>咨询报名</h4>
+                    <p>提交加盟意向，总部1小时内联系</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>选址评估</h4>
+                    <p>锁定区域，专业团队实地考察</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>总部培训</h4>
+                    <p>运营+营销系统培训，快速上手</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4>签订合同</h4>
+                    <p>确认合作，签订正式加盟合同</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h4>筹备开业</h4>
+                    <p>执照办理+设备配送+货品陈列</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h4>正式运营</h4>
+                    <p>落地拉新方案，总部持续扶持</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 报名咨询区 -->
+    <div class="consult" id="consult">
+        <div class="container">
+            <div class="section-title">
+                <h2>立即咨询 · 抢占创业名额</h2>
+                <p>优质区域名额有限，先到先得，手慢无！</p>
+            </div>
+            <div class="consult-content">
+                <div class="consult-form">
+                    <h3 class="form-title">填写报名信息，总部1小时内联系您</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">姓名</label>
+                            <input type="text" id="name" placeholder="请输入您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">联系电话</label>
+                            <input type="tel" id="phone" placeholder="请输入您的手机号码" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="area">意向区域</label>
+                            <input type="text" id="area" placeholder="例如：哈尔滨市江北区" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">是否有创业经验</label>
+                            <input type="text" id="experience" placeholder="是/否" required>
+                        </div>
+                        <button type="submit" class="form-btn">提交报名，抢占名额</button>
+                    </form>
+                </div>
+                <div class="consult-contact">
+                    <h3 class="contact-title">直接联系加盟顾问</h3>
+                    <div class="contact-phone">15164565011</div>
+                    <span class="contact-highlight">微信同号，添加即刻沟通</span>
+                    <p class="contact-desc">咨询顾问：陈经理</p>
+                    <p class="contact-desc">工作时间：9:00-18:00（节假日不休）</p>
+                    <p class="contact-desc">添加微信可免费领取《加盟盈利测算表》<br>及《社区门店运营手册》</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 品牌实力区 -->
+    <div class="brand">
+        <div class="container">
+            <div class="section-title">
+                <h2>品牌实力 · 值得信赖</h2>
+                <p>强大的品牌后盾，是您创业成功的保障</p>
+            </div>
+            <div class="brand-cards">
+                <div class="brand-card">
+                    <div class="brand-icon">🌐</div>
+                    <h3>成熟商业模式</h3>
+                    <p>深耕社区团购领域多年，模式经过市场验证，适配万亿级消费市场</p>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-icon">🚛</div>
+                    <h3>全链路供应链</h3>
+                    <p>51个仓储中心覆盖核心区域，货源稳定，配送高效，供货价更具优势</p>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-icon">🌟</div>
+                    <h3>高口碑高续约</h3>
+                    <p>超90%加盟商续约率，老店主口碑推荐，品牌影响力持续扩大</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">九佰街社区团购</div>
+                    <p class="footer-desc">0费加盟·5万启动·4-5个月回本<br>社区创业优选品牌</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p>加盟热线：15164565011（微信同步）</p>
+                    <p>咨询顾问：陈经理</p>
+                    <p>总部地址：黑龙江省哈尔滨市XX区XX路XX号</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速导航</h4>
+                    <ul>
+                        <li><a href="#about-company">关于我们</a></li>
+                        <li><a href="#policy">加盟政策</a></li>
+                        <li><a href="#support">总部扶持</a></li>
+                        <li><a href="#store-opening">门店开业</a></li>
+                        <li><a href="#cost-profit">成本收益</a></li>
+                        <li><a href="#process">加盟流程</a></li>
+                        <li><a href="#consult">立即加盟</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2025 九佰街社区团购 版权所有 | 加盟热线：15164565011
+            </div>
+        </div>
+    </div>
+
+    <!-- 交互脚本 -->
+    <script>
+        // 扶持政策标签切换
+        const tabs = document.querySelectorAll('.support-tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+
+        // 锚点平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80, // 减去导航栏高度，避免被遮挡
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // 表单提交处理
+        const form = document.querySelector('.consult-form form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // 获取表单数据
+                const formData = {
+                    name: document.getElementById('name').value,
+                    phone: document.getElementById('phone').value,
+                    area: document.getElementById('area').value,
+                    experience: document.getElementById('experience').value
+                };
+                
+                // 简单验证
+                if (!formData.name || !formData.phone || !formData.area) {
+                    alert('请填写必填字段');
+                    return;
+                }
+                
+                // 模拟表单提交
+                alert(`报名成功！我们将尽快与${formData.name}联系`);
+                form.reset();
+            });
+        }
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.nav');
+            if (window.scrollY > 50) {
+                nav.style.padding = '10px 0';
+                nav.style.boxShadow = '0 4px 15px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.padding = '15px 0';
+                nav.style.boxShadow = 'var(--shadow)';
+            }
+        });
+    </script>
+</body>
+</html>
